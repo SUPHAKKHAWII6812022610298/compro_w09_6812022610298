@@ -1,7 +1,7 @@
   #include <stdio.h>
 
 int main() {
-    int start, stop;
+    int start , stop;
     
     printf("Enter start number: ");
     scanf("%d", &start);
@@ -9,9 +9,10 @@ int main() {
     scanf("%d", &stop);
 
     if (start < stop) {
-        printf("Start number is %d and stop number is %d\n", start, stop);
+        printf("Start number is %d and stop number is %d\n", start , stop);
 
-        for (int i = start; i <= stop; i++) {
+        for (int i = start; i <= stop; i++) 
+        {
              printf("%d ", i);
             
         }

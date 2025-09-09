@@ -1,3 +1,4 @@
+//ใช้ do whlie
 #include <stdio.h>
 int main() {
     int i = 1;                    // กำหนดค่าเริ่มต้น i = 1
